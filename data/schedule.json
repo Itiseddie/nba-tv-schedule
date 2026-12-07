@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:38:46.983Z",
+ "generated": "2026-12-07T01:01:42.426Z",
  "partial": {
   "2026-12-11": "Only the games on national TV are listed for this day so far."
  },
@@ -30,7 +30,9 @@
    "a": "Phoenix Suns",
    "h": "Houston Rockets",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 110,
+   "hs": 121
   },
   {
    "id": "401937097",
@@ -38,7 +40,9 @@
    "a": "Milwaukee Bucks",
    "h": "Utah Jazz",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 109,
+   "hs": 136
   },
   {
    "id": "401937098",
@@ -46,7 +50,7 @@
    "a": "Orlando Magic",
    "h": "Cleveland Cavaliers",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401937099",
@@ -54,7 +58,7 @@
    "a": "Washington Wizards",
    "h": "New York Knicks",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401937100",
@@ -62,7 +66,7 @@
    "a": "LA Clippers",
    "h": "Minnesota Timberwolves",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401937101",
@@ -70,7 +74,7 @@
    "a": "Los Angeles Lakers",
    "h": "Oklahoma City Thunder",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401937102",
