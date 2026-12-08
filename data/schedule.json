@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:55:44.945Z",
+ "generated": "2026-12-08T03:22:15.830Z",
  "partial": {
   "2026-12-11": "Only the games on national TV are listed for this day so far."
  },
@@ -80,7 +80,9 @@
    "a": "Miami Heat",
    "h": "Indiana Pacers",
    "t": "nbcsn",
-   "state": "pre"
+   "state": "post",
+   "as": 110,
+   "hs": 138
   },
   {
    "id": "401937104",
@@ -88,7 +90,9 @@
    "a": "Charlotte Hornets",
    "h": "Toronto Raptors",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 111,
+   "hs": 117
   },
   {
    "id": "401937105",
@@ -96,7 +100,9 @@
    "a": "Brooklyn Nets",
    "h": "Chicago Bulls",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 118,
+   "hs": 91
   },
   {
    "id": "401937106",
@@ -104,7 +110,7 @@
    "a": "Golden State Warriors",
    "h": "New Orleans Pelicans",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401937079",
