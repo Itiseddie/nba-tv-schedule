@@ -1,79 +1,9 @@
 {
- "generated": "2026-12-08T03:22:15.830Z",
+ "generated": "2026-12-08T06:22:20.284Z",
  "partial": {
   "2026-12-11": "Only the games on national TV are listed for this day so far."
  },
  "games": [
-  {
-   "id": "401937096",
-   "s": "2026-12-06T20:30:00Z",
-   "a": "Phoenix Suns",
-   "h": "Houston Rockets",
-   "t": "lp",
-   "state": "post",
-   "as": 110,
-   "hs": 121
-  },
-  {
-   "id": "401937097",
-   "s": "2026-12-06T22:00:00Z",
-   "a": "Milwaukee Bucks",
-   "h": "Utah Jazz",
-   "t": "lp",
-   "state": "post",
-   "as": 109,
-   "hs": 136
-  },
-  {
-   "id": "401937098",
-   "s": "2026-12-06T23:00:00Z",
-   "a": "Orlando Magic",
-   "h": "Cleveland Cavaliers",
-   "t": "lp",
-   "state": "post",
-   "as": 118,
-   "hs": 105
-  },
-  {
-   "id": "401937099",
-   "s": "2026-12-06T23:00:00Z",
-   "a": "Washington Wizards",
-   "h": "New York Knicks",
-   "t": "lp",
-   "state": "post",
-   "as": 115,
-   "hs": 112
-  },
-  {
-   "id": "401937100",
-   "s": "2026-12-07T00:00:00Z",
-   "a": "LA Clippers",
-   "h": "Minnesota Timberwolves",
-   "t": "lp",
-   "state": "post",
-   "as": 104,
-   "hs": 105
-  },
-  {
-   "id": "401937101",
-   "s": "2026-12-07T00:00:00Z",
-   "a": "Los Angeles Lakers",
-   "h": "Oklahoma City Thunder",
-   "t": "lp",
-   "state": "post",
-   "as": 117,
-   "hs": 113
-  },
-  {
-   "id": "401937102",
-   "s": "2026-12-07T02:00:00Z",
-   "a": "Sacramento Kings",
-   "h": "Denver Nuggets",
-   "t": "lp",
-   "state": "post",
-   "as": 102,
-   "hs": 115
-  },
   {
    "id": "401937103",
    "s": "2026-12-08T00:00:00Z",
@@ -110,7 +40,9 @@
    "a": "Golden State Warriors",
    "h": "New Orleans Pelicans",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 120,
+   "hs": 119
   },
   {
    "id": "401937079",
