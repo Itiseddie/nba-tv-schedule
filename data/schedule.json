@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T06:22:20.284Z",
+ "generated": "2026-12-08T19:02:04.743Z",
  "partial": {
-  "2026-12-11": "Only the games on national TV are listed for this day so far."
+  "2026-12-15": "Only the games on national TV are listed for this day so far."
  },
  "games": [
   {
@@ -370,6 +370,22 @@
    "a": "New Orleans Pelicans",
    "h": "Los Angeles Lakers",
    "t": "nbatv",
+   "state": "pre"
+  },
+  {
+   "id": "401910115",
+   "s": "2026-12-16T01:00:00Z",
+   "a": "San Antonio Spurs",
+   "h": "Cleveland Cavaliers",
+   "t": "nbc",
+   "state": "pre"
+  },
+  {
+   "id": "401910116",
+   "s": "2026-12-16T04:00:00Z",
+   "a": "Denver Nuggets",
+   "h": "Portland Trail Blazers",
+   "t": "nbc",
    "state": "pre"
   }
  ]
