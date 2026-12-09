@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:33:09.082Z",
+ "generated": "2026-12-09T04:09:02.545Z",
  "partial": {
   "2026-12-15": "Only the games on national TV are listed for this day so far."
  },
@@ -50,7 +50,9 @@
    "a": "Boston Celtics",
    "h": "Atlanta Hawks",
    "t": "prime",
-   "state": "in"
+   "state": "post",
+   "as": 111,
+   "hs": 97
   },
   {
    "id": "401937080",
@@ -58,7 +60,7 @@
    "a": "San Antonio Spurs",
    "h": "Memphis Grizzlies",
    "t": "prime",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401937107",
