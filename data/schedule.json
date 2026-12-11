@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:06:09.749Z",
+ "generated": "2026-12-11T06:58:34.862Z",
  "partial": {
   "2026-12-15": "Only the games on national TV are listed for this day so far."
  },
@@ -10,7 +10,9 @@
    "a": "New York Knicks",
    "h": "Charlotte Hornets",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 114,
+   "hs": 103
   },
   {
    "id": "401937108",
@@ -18,7 +20,9 @@
    "a": "Chicago Bulls",
    "h": "Orlando Magic",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 106,
+   "hs": 101
   },
   {
    "id": "401937109",
@@ -26,7 +30,9 @@
    "a": "Indiana Pacers",
    "h": "Washington Wizards",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 105,
+   "hs": 106
   },
   {
    "id": "401938680",
@@ -34,7 +40,9 @@
    "a": "Detroit Pistons",
    "h": "Philadelphia 76ers",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 110,
+   "hs": 93
   },
   {
    "id": "401937110",
@@ -42,7 +50,9 @@
    "a": "New Orleans Pelicans",
    "h": "Brooklyn Nets",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 116,
+   "hs": 121
   },
   {
    "id": "401937111",
@@ -50,7 +60,9 @@
    "a": "Cleveland Cavaliers",
    "h": "Miami Heat",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 89,
+   "hs": 139
   },
   {
    "id": "401937112",
@@ -58,7 +70,9 @@
    "a": "Toronto Raptors",
    "h": "Milwaukee Bucks",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 130,
+   "hs": 119
   },
   {
    "id": "401938765",
@@ -66,7 +80,9 @@
    "a": "Portland Trail Blazers",
    "h": "Dallas Mavericks",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 95,
+   "hs": 129
   },
   {
    "id": "401937113",
@@ -74,7 +90,9 @@
    "a": "Oklahoma City Thunder",
    "h": "Phoenix Suns",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 123,
+   "hs": 104
   },
   {
    "id": "401937114",
@@ -82,7 +100,9 @@
    "a": "Denver Nuggets",
    "h": "Golden State Warriors",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 117,
+   "hs": 142
   },
   {
    "id": "401937115",
@@ -90,7 +110,9 @@
    "a": "Utah Jazz",
    "h": "Los Angeles Lakers",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 120,
+   "hs": 119
   },
   {
    "id": "401937116",
@@ -98,7 +120,9 @@
    "a": "Minnesota Timberwolves",
    "h": "Sacramento Kings",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 106,
+   "hs": 109
   },
   {
    "id": "401937117",
@@ -106,7 +130,9 @@
    "a": "Houston Rockets",
    "h": "LA Clippers",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 127,
+   "hs": 113
   },
   {
    "id": "401909456",
