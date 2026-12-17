@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:53:39.057Z",
+ "generated": "2026-12-17T00:45:24.786Z",
  "partial": {},
  "games": [
   {
@@ -28,7 +28,7 @@
    "a": "Washington Wizards",
    "h": "Boston Celtics",
    "t": "espn",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910118",
@@ -36,7 +36,7 @@
    "a": "LA Clippers",
    "h": "Charlotte Hornets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910119",
@@ -44,7 +44,7 @@
    "a": "Phoenix Suns",
    "h": "Detroit Pistons",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910120",
@@ -52,7 +52,7 @@
    "a": "Golden State Warriors",
    "h": "Indiana Pacers",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910121",
@@ -60,7 +60,7 @@
    "a": "Cleveland Cavaliers",
    "h": "Orlando Magic",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910122",
@@ -68,7 +68,7 @@
    "a": "Dallas Mavericks",
    "h": "Brooklyn Nets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910123",
@@ -76,7 +76,7 @@
    "a": "San Antonio Spurs",
    "h": "Toronto Raptors",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910124",
