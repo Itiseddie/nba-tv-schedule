@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T06:54:56.788Z",
+ "generated": "2026-12-18T01:58:15.245Z",
  "partial": {},
  "games": [
   {
@@ -138,7 +138,7 @@
    "a": "Portland Trail Blazers",
    "h": "Indiana Pacers",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910131",
@@ -146,7 +146,7 @@
    "a": "Dallas Mavericks",
    "h": "Philadelphia 76ers",
    "t": "nbatv",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910132",
