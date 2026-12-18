@@ -1,6 +1,8 @@
 {
- "generated": "2026-12-18T07:59:46.695Z",
- "partial": {},
+ "generated": "2026-12-18T18:39:30.655Z",
+ "partial": {
+  "2026-12-25": "Only the games on national TV are listed for this day so far."
+ },
  "games": [
   {
    "id": "401910130",
@@ -462,6 +464,46 @@
    "a": "Golden State Warriors",
    "h": "LA Clippers",
    "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401909097",
+   "s": "2026-12-25T17:00:00Z",
+   "a": "San Antonio Spurs",
+   "h": "New York Knicks",
+   "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401909098",
+   "s": "2026-12-25T19:30:00Z",
+   "a": "Miami Heat",
+   "h": "Boston Celtics",
+   "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401909099",
+   "s": "2026-12-25T22:00:00Z",
+   "a": "Philadelphia 76ers",
+   "h": "Los Angeles Lakers",
+   "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401909100",
+   "s": "2026-12-26T01:00:00Z",
+   "a": "Oklahoma City Thunder",
+   "h": "Minnesota Timberwolves",
+   "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401909101",
+   "s": "2026-12-26T03:30:00Z",
+   "a": "Denver Nuggets",
+   "h": "Golden State Warriors",
+   "t": "espn",
    "state": "pre"
   }
  ]
