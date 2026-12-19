@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:32:07.031Z",
+ "generated": "2026-12-19T18:08:14.708Z",
  "partial": {
   "2026-12-25": "Only the games on national TV are listed for this day so far."
  },
@@ -498,6 +498,70 @@
    "a": "Denver Nuggets",
    "h": "Golden State Warriors",
    "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401910187",
+   "s": "2026-12-26T18:00:00Z",
+   "a": "Portland Trail Blazers",
+   "h": "Washington Wizards",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910188",
+   "s": "2026-12-26T20:30:00Z",
+   "a": "Charlotte Hornets",
+   "h": "Atlanta Hawks",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910189",
+   "s": "2026-12-26T22:00:00Z",
+   "a": "Indiana Pacers",
+   "h": "Utah Jazz",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910190",
+   "s": "2026-12-26T23:00:00Z",
+   "a": "New Orleans Pelicans",
+   "h": "Brooklyn Nets",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910191",
+   "s": "2026-12-27T00:00:00Z",
+   "a": "Toronto Raptors",
+   "h": "Orlando Magic",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910192",
+   "s": "2026-12-27T01:00:00Z",
+   "a": "Detroit Pistons",
+   "h": "Chicago Bulls",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910193",
+   "s": "2026-12-27T01:00:00Z",
+   "a": "Phoenix Suns",
+   "h": "Dallas Mavericks",
+   "t": "nbatv",
+   "state": "pre"
+  },
+  {
+   "id": "401910194",
+   "s": "2026-12-27T03:30:00Z",
+   "a": "Memphis Grizzlies",
+   "h": "LA Clippers",
+   "t": "lp",
    "state": "pre"
   }
  ]
