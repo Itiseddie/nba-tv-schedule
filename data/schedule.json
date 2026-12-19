@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:39:30.655Z",
+ "generated": "2026-12-19T01:41:58.907Z",
  "partial": {
   "2026-12-25": "Only the games on national TV are listed for this day so far."
  },
@@ -40,7 +40,7 @@
    "a": "Oklahoma City Thunder",
    "h": "Charlotte Hornets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910135",
@@ -48,7 +48,7 @@
    "a": "New York Knicks",
    "h": "Washington Wizards",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910139",
@@ -56,7 +56,7 @@
    "a": "Golden State Warriors",
    "h": "Toronto Raptors",
    "t": "prime",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910136",
@@ -64,7 +64,7 @@
    "a": "Utah Jazz",
    "h": "Boston Celtics",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910137",
@@ -72,7 +72,7 @@
    "a": "Orlando Magic",
    "h": "Brooklyn Nets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910138",
@@ -80,7 +80,7 @@
    "a": "Cleveland Cavaliers",
    "h": "Detroit Pistons",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910134",
@@ -88,7 +88,7 @@
    "a": "LA Clippers",
    "h": "Miami Heat",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910140",
@@ -96,7 +96,7 @@
    "a": "Houston Rockets",
    "h": "Memphis Grizzlies",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910141",
@@ -104,7 +104,7 @@
    "a": "Phoenix Suns",
    "h": "Milwaukee Bucks",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910142",
@@ -112,7 +112,7 @@
    "a": "Los Angeles Lakers",
    "h": "Minnesota Timberwolves",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910143",
@@ -120,7 +120,7 @@
    "a": "Sacramento Kings",
    "h": "New Orleans Pelicans",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910144",
@@ -128,7 +128,7 @@
    "a": "Chicago Bulls",
    "h": "San Antonio Spurs",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910145",
