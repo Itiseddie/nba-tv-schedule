@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:09:46.583Z",
+ "generated": "2026-12-20T22:09:28.990Z",
  "partial": {
   "2026-12-25": "Only the games on national TV are listed for this day so far."
  },
@@ -50,7 +50,7 @@
    "a": "Washington Wizards",
    "h": "Brooklyn Nets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910150",
@@ -58,7 +58,7 @@
    "a": "Houston Rockets",
    "h": "Toronto Raptors",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910151",
@@ -66,7 +66,7 @@
    "a": "Phoenix Suns",
    "h": "Memphis Grizzlies",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910152",
