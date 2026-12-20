@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:08:14.708Z",
+ "generated": "2026-12-20T00:32:36.118Z",
  "partial": {
   "2026-12-25": "Only the games on national TV are listed for this day so far."
  },
@@ -130,7 +130,7 @@
    "a": "Portland Trail Blazers",
    "h": "Charlotte Hornets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910146",
@@ -138,7 +138,7 @@
    "a": "Orlando Magic",
    "h": "Atlanta Hawks",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910147",
