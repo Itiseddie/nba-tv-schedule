@@ -1,116 +1,18 @@
 {
- "generated": "2026-12-22T01:12:45.834Z",
+ "generated": "2026-12-22T07:37:59.786Z",
  "partial": {
   "2026-12-25": "Only the games on national TV are listed for this day so far."
  },
  "games": [
-  {
-   "id": "401910149",
-   "s": "2026-12-20T20:00:00Z",
-   "a": "Washington Wizards",
-   "h": "Brooklyn Nets",
-   "t": "lp",
-   "state": "post",
-   "as": 102,
-   "hs": 105
-  },
-  {
-   "id": "401910150",
-   "s": "2026-12-20T20:30:00Z",
-   "a": "Houston Rockets",
-   "h": "Toronto Raptors",
-   "t": "lp",
-   "state": "post",
-   "as": 106,
-   "hs": 108
-  },
-  {
-   "id": "401910151",
-   "s": "2026-12-20T21:00:00Z",
-   "a": "Phoenix Suns",
-   "h": "Memphis Grizzlies",
-   "t": "lp",
-   "state": "post",
-   "as": 105,
-   "hs": 96
-  },
-  {
-   "id": "401910152",
-   "s": "2026-12-20T23:00:00Z",
-   "a": "Utah Jazz",
-   "h": "Cleveland Cavaliers",
-   "t": "lp",
-   "state": "post",
-   "as": 115,
-   "hs": 119
-  },
-  {
-   "id": "401910153",
-   "s": "2026-12-20T23:00:00Z",
-   "a": "Sacramento Kings",
-   "h": "Miami Heat",
-   "t": "lp",
-   "state": "post",
-   "as": 107,
-   "hs": 119
-  },
-  {
-   "id": "401910154",
-   "s": "2026-12-21T00:00:00Z",
-   "a": "Oklahoma City Thunder",
-   "h": "Atlanta Hawks",
-   "t": "lp",
-   "state": "post",
-   "as": 120,
-   "hs": 110
-  },
-  {
-   "id": "401910155",
-   "s": "2026-12-21T00:00:00Z",
-   "a": "San Antonio Spurs",
-   "h": "New Orleans Pelicans",
-   "t": "lp",
-   "state": "post",
-   "as": 109,
-   "hs": 96
-  },
-  {
-   "id": "401910156",
-   "s": "2026-12-21T01:00:00Z",
-   "a": "Detroit Pistons",
-   "h": "Boston Celtics",
-   "t": "lp",
-   "state": "post",
-   "as": 115,
-   "hs": 118
-  },
-  {
-   "id": "401910157",
-   "s": "2026-12-21T01:00:00Z",
-   "a": "Golden State Warriors",
-   "h": "Milwaukee Bucks",
-   "t": "lp",
-   "state": "post",
-   "as": 116,
-   "hs": 101
-  },
-  {
-   "id": "401910158",
-   "s": "2026-12-21T03:00:00Z",
-   "a": "Indiana Pacers",
-   "h": "LA Clippers",
-   "t": "lp",
-   "state": "post",
-   "as": 132,
-   "hs": 124
-  },
   {
    "id": "401910159",
    "s": "2026-12-22T00:00:00Z",
    "a": "Philadelphia 76ers",
    "h": "Charlotte Hornets",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 96,
+   "hs": 107
   },
   {
    "id": "401910160",
@@ -118,7 +20,9 @@
    "a": "New York Knicks",
    "h": "Cleveland Cavaliers",
    "t": "nbcsn",
-   "state": "in"
+   "state": "post",
+   "as": 100,
+   "hs": 107
   },
   {
    "id": "401910161",
@@ -126,7 +30,9 @@
    "a": "Sacramento Kings",
    "h": "Orlando Magic",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 103,
+   "hs": 136
   },
   {
    "id": "401910162",
@@ -134,7 +40,9 @@
    "a": "Portland Trail Blazers",
    "h": "Brooklyn Nets",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 95,
+   "hs": 112
   },
   {
    "id": "401910163",
@@ -142,7 +50,9 @@
    "a": "Chicago Bulls",
    "h": "Miami Heat",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 122,
+   "hs": 128
   },
   {
    "id": "401910164",
@@ -150,7 +60,9 @@
    "a": "Phoenix Suns",
    "h": "Minnesota Timberwolves",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 119,
+   "hs": 113
   },
   {
    "id": "401910165",
@@ -158,7 +70,9 @@
    "a": "Memphis Grizzlies",
    "h": "New Orleans Pelicans",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 102,
+   "hs": 90
   },
   {
    "id": "401910166",
@@ -166,7 +80,9 @@
    "a": "Milwaukee Bucks",
    "h": "San Antonio Spurs",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 103,
+   "hs": 118
   },
   {
    "id": "401910167",
@@ -174,7 +90,9 @@
    "a": "Indiana Pacers",
    "h": "Los Angeles Lakers",
    "t": "nbatv",
-   "state": "pre"
+   "state": "post",
+   "as": 108,
+   "hs": 109
   },
   {
    "id": "401910168",
@@ -182,7 +100,9 @@
    "a": "Denver Nuggets",
    "h": "LA Clippers",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 126,
+   "hs": 88
   },
   {
    "id": "401910169",
