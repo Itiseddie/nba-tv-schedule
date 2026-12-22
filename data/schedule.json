@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:57:11.073Z",
+ "generated": "2026-12-22T01:12:45.834Z",
  "partial": {
   "2026-12-25": "Only the games on national TV are listed for this day so far."
  },
@@ -110,7 +110,7 @@
    "a": "Philadelphia 76ers",
    "h": "Charlotte Hornets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910160",
@@ -118,7 +118,7 @@
    "a": "New York Knicks",
    "h": "Cleveland Cavaliers",
    "t": "nbcsn",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910161",
@@ -126,7 +126,7 @@
    "a": "Sacramento Kings",
    "h": "Orlando Magic",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910162",
@@ -134,7 +134,7 @@
    "a": "Portland Trail Blazers",
    "h": "Brooklyn Nets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910163",
@@ -142,7 +142,7 @@
    "a": "Chicago Bulls",
    "h": "Miami Heat",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910164",
@@ -150,7 +150,7 @@
    "a": "Phoenix Suns",
    "h": "Minnesota Timberwolves",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910165",
@@ -158,7 +158,7 @@
    "a": "Memphis Grizzlies",
    "h": "New Orleans Pelicans",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910166",
@@ -166,7 +166,7 @@
    "a": "Milwaukee Bucks",
    "h": "San Antonio Spurs",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910167",
