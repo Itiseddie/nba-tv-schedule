@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:35:03.737Z",
+ "generated": "2026-12-25T23:20:41.315Z",
  "partial": {},
  "games": [
   {
@@ -8,7 +8,9 @@
    "a": "San Antonio Spurs",
    "h": "New York Knicks",
    "t": "espn",
-   "state": "in"
+   "state": "post",
+   "as": 93,
+   "hs": 91
   },
   {
    "id": "401909098",
@@ -16,7 +18,9 @@
    "a": "Miami Heat",
    "h": "Boston Celtics",
    "t": "espn",
-   "state": "pre"
+   "state": "post",
+   "as": 85,
+   "hs": 131
   },
   {
    "id": "401909099",
@@ -24,7 +28,7 @@
    "a": "Philadelphia 76ers",
    "h": "Los Angeles Lakers",
    "t": "espn",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401909100",
