@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:20:41.315Z",
+ "generated": "2026-12-26T03:20:53.367Z",
  "partial": {},
  "games": [
   {
@@ -28,7 +28,9 @@
    "a": "Philadelphia 76ers",
    "h": "Los Angeles Lakers",
    "t": "espn",
-   "state": "in"
+   "state": "post",
+   "as": 126,
+   "hs": 104
   },
   {
    "id": "401909100",
@@ -36,7 +38,7 @@
    "a": "Oklahoma City Thunder",
    "h": "Minnesota Timberwolves",
    "t": "espn",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401909101",
