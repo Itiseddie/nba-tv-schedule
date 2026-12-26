@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:39:26.621Z",
+ "generated": "2026-12-26T22:38:30.621Z",
  "partial": {},
  "games": [
   {
@@ -58,7 +58,9 @@
    "a": "Portland Trail Blazers",
    "h": "Washington Wizards",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 113,
+   "hs": 123
   },
   {
    "id": "401910188",
@@ -66,7 +68,7 @@
    "a": "Charlotte Hornets",
    "h": "Atlanta Hawks",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910189",
@@ -74,7 +76,7 @@
    "a": "Indiana Pacers",
    "h": "Utah Jazz",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910190",
