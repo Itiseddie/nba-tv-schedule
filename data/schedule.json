@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:47:13.810Z",
+ "generated": "2026-12-28T02:42:03.863Z",
  "partial": {},
  "games": [
   {
@@ -88,7 +88,9 @@
    "a": "Oklahoma City Thunder",
    "h": "Houston Rockets",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 119,
+   "hs": 102
   },
   {
    "id": "401910196",
@@ -96,7 +98,9 @@
    "a": "Washington Wizards",
    "h": "Cleveland Cavaliers",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 104,
+   "hs": 123
   },
   {
    "id": "401910197",
@@ -104,7 +108,9 @@
    "a": "Charlotte Hornets",
    "h": "Miami Heat",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 129,
+   "hs": 123
   },
   {
    "id": "401910198",
@@ -112,7 +118,9 @@
    "a": "Brooklyn Nets",
    "h": "New York Knicks",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 106,
+   "hs": 115
   },
   {
    "id": "401910199",
@@ -120,7 +128,9 @@
    "a": "Milwaukee Bucks",
    "h": "Orlando Magic",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 92,
+   "hs": 113
   },
   {
    "id": "401910200",
@@ -128,7 +138,9 @@
    "a": "Utah Jazz",
    "h": "Sacramento Kings",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 122,
+   "hs": 117
   },
   {
    "id": "401910201",
@@ -136,7 +148,9 @@
    "a": "Portland Trail Blazers",
    "h": "Detroit Pistons",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 97,
+   "hs": 104
   },
   {
    "id": "401910202",
@@ -144,7 +158,9 @@
    "a": "Atlanta Hawks",
    "h": "San Antonio Spurs",
    "t": "lp",
-   "state": "pre"
+   "state": "post",
+   "as": 96,
+   "hs": 132
   },
   {
    "id": "401910203",
@@ -152,7 +168,7 @@
    "a": "Indiana Pacers",
    "h": "Denver Nuggets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910204",
@@ -160,7 +176,7 @@
    "a": "Minnesota Timberwolves",
    "h": "Golden State Warriors",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910205",
@@ -168,7 +184,7 @@
    "a": "Philadelphia 76ers",
    "h": "LA Clippers",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910206",
@@ -176,7 +192,7 @@
    "a": "Memphis Grizzlies",
    "h": "Los Angeles Lakers",
    "t": "nbatv",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910207",
