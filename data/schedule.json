@@ -1,134 +1,16 @@
 {
- "generated": "2026-12-29T02:12:50.832Z",
+ "generated": "2026-12-29T09:44:35.983Z",
  "partial": {},
  "games": [
-  {
-   "id": "401910195",
-   "s": "2026-12-27T20:30:00Z",
-   "a": "Oklahoma City Thunder",
-   "h": "Houston Rockets",
-   "t": "lp",
-   "state": "post",
-   "as": 119,
-   "hs": 102
-  },
-  {
-   "id": "401910196",
-   "s": "2026-12-27T23:00:00Z",
-   "a": "Washington Wizards",
-   "h": "Cleveland Cavaliers",
-   "t": "lp",
-   "state": "post",
-   "as": 104,
-   "hs": 123
-  },
-  {
-   "id": "401910197",
-   "s": "2026-12-27T23:00:00Z",
-   "a": "Charlotte Hornets",
-   "h": "Miami Heat",
-   "t": "lp",
-   "state": "post",
-   "as": 129,
-   "hs": 123
-  },
-  {
-   "id": "401910198",
-   "s": "2026-12-27T23:00:00Z",
-   "a": "Brooklyn Nets",
-   "h": "New York Knicks",
-   "t": "lp",
-   "state": "post",
-   "as": 106,
-   "hs": 115
-  },
-  {
-   "id": "401910199",
-   "s": "2026-12-27T23:00:00Z",
-   "a": "Milwaukee Bucks",
-   "h": "Orlando Magic",
-   "t": "lp",
-   "state": "post",
-   "as": 92,
-   "hs": 113
-  },
-  {
-   "id": "401910200",
-   "s": "2026-12-27T23:00:00Z",
-   "a": "Utah Jazz",
-   "h": "Sacramento Kings",
-   "t": "lp",
-   "state": "post",
-   "as": 122,
-   "hs": 117
-  },
-  {
-   "id": "401910201",
-   "s": "2026-12-28T00:00:00Z",
-   "a": "Portland Trail Blazers",
-   "h": "Detroit Pistons",
-   "t": "lp",
-   "state": "post",
-   "as": 97,
-   "hs": 104
-  },
-  {
-   "id": "401910202",
-   "s": "2026-12-28T00:00:00Z",
-   "a": "Atlanta Hawks",
-   "h": "San Antonio Spurs",
-   "t": "lp",
-   "state": "post",
-   "as": 96,
-   "hs": 132
-  },
-  {
-   "id": "401910203",
-   "s": "2026-12-28T01:00:00Z",
-   "a": "Indiana Pacers",
-   "h": "Denver Nuggets",
-   "t": "lp",
-   "state": "post",
-   "as": 102,
-   "hs": 125
-  },
-  {
-   "id": "401910204",
-   "s": "2026-12-28T01:30:00Z",
-   "a": "Minnesota Timberwolves",
-   "h": "Golden State Warriors",
-   "t": "lp",
-   "state": "post",
-   "as": 104,
-   "hs": 105
-  },
-  {
-   "id": "401910205",
-   "s": "2026-12-28T02:00:00Z",
-   "a": "Philadelphia 76ers",
-   "h": "LA Clippers",
-   "t": "lp",
-   "state": "post",
-   "as": 119,
-   "hs": 117
-  },
-  {
-   "id": "401910206",
-   "s": "2026-12-28T02:00:00Z",
-   "a": "Memphis Grizzlies",
-   "h": "Los Angeles Lakers",
-   "t": "nbatv",
-   "state": "post",
-   "as": 98,
-   "hs": 110
-  },
   {
    "id": "401910207",
    "s": "2026-12-29T00:30:00Z",
    "a": "New Orleans Pelicans",
    "h": "Toronto Raptors",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 95,
+   "hs": 108
   },
   {
    "id": "401910208",
@@ -136,7 +18,9 @@
    "a": "Cleveland Cavaliers",
    "h": "Boston Celtics",
    "t": "nbc",
-   "state": "in"
+   "state": "post",
+   "as": 120,
+   "hs": 134
   },
   {
    "id": "401910209",
@@ -144,7 +28,9 @@
    "a": "Golden State Warriors",
    "h": "Phoenix Suns",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 107,
+   "hs": 110
   },
   {
    "id": "401910210",
@@ -152,7 +38,9 @@
    "a": "Minnesota Timberwolves",
    "h": "Denver Nuggets",
    "t": "nbc",
-   "state": "pre"
+   "state": "post",
+   "as": 113,
+   "hs": 101
   },
   {
    "id": "401910211",
@@ -583,6 +471,78 @@
    "s": "2027-01-05T03:00:00Z",
    "a": "New York Knicks",
    "h": "Portland Trail Blazers",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910265",
+   "s": "2027-01-06T00:00:00Z",
+   "a": "Atlanta Hawks",
+   "h": "Charlotte Hornets",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910266",
+   "s": "2027-01-06T00:00:00Z",
+   "a": "Toronto Raptors",
+   "h": "Cleveland Cavaliers",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910267",
+   "s": "2027-01-06T00:00:00Z",
+   "a": "LA Clippers",
+   "h": "Orlando Magic",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910268",
+   "s": "2027-01-06T00:00:00Z",
+   "a": "Los Angeles Lakers",
+   "h": "Washington Wizards",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910269",
+   "s": "2027-01-06T00:30:00Z",
+   "a": "Memphis Grizzlies",
+   "h": "Miami Heat",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910270",
+   "s": "2027-01-06T01:00:00Z",
+   "a": "Milwaukee Bucks",
+   "h": "Chicago Bulls",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910271",
+   "s": "2027-01-06T01:00:00Z",
+   "a": "Minnesota Timberwolves",
+   "h": "Houston Rockets",
+   "t": "nbc",
+   "state": "pre"
+  },
+  {
+   "id": "401910272",
+   "s": "2027-01-06T03:00:00Z",
+   "a": "Phoenix Suns",
+   "h": "Denver Nuggets",
+   "t": "nbc",
+   "state": "pre"
+  },
+  {
+   "id": "401910273",
+   "s": "2027-01-06T03:00:00Z",
+   "a": "Detroit Pistons",
+   "h": "Sacramento Kings",
    "t": "lp",
    "state": "pre"
   }
