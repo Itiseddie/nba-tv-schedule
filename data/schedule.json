@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:49:11.128Z",
+ "generated": "2026-12-30T20:34:10.145Z",
  "partial": {},
  "games": [
   {
@@ -522,6 +522,46 @@
    "a": "Detroit Pistons",
    "h": "Sacramento Kings",
    "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910274",
+   "s": "2027-01-07T00:30:00Z",
+   "a": "Utah Jazz",
+   "h": "Brooklyn Nets",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910275",
+   "s": "2027-01-07T00:30:00Z",
+   "a": "Oklahoma City Thunder",
+   "h": "Philadelphia 76ers",
+   "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401910276",
+   "s": "2027-01-07T01:00:00Z",
+   "a": "Portland Trail Blazers",
+   "h": "New Orleans Pelicans",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910277",
+   "s": "2027-01-07T01:00:00Z",
+   "a": "Indiana Pacers",
+   "h": "San Antonio Spurs",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910278",
+   "s": "2027-01-07T03:00:00Z",
+   "a": "New York Knicks",
+   "h": "Golden State Warriors",
+   "t": "espn",
    "state": "pre"
   }
  ]
