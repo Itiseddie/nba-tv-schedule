@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:44:35.983Z",
+ "generated": "2026-12-30T00:11:06.136Z",
  "partial": {},
  "games": [
   {
@@ -48,7 +48,7 @@
    "a": "Chicago Bulls",
    "h": "Atlanta Hawks",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910212",
@@ -56,7 +56,7 @@
    "a": "Orlando Magic",
    "h": "Charlotte Hornets",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910213",
