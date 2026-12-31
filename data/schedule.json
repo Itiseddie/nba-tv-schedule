@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T07:18:46.586Z",
+ "generated": "2026-12-31T20:47:36.977Z",
  "partial": {},
  "games": [
   {
@@ -68,7 +68,9 @@
    "a": "San Antonio Spurs",
    "h": "Charlotte Hornets",
    "t": "nbatv",
-   "state": "pre"
+   "state": "post",
+   "as": 115,
+   "hs": 93
   },
   {
    "id": "401910227",
@@ -76,7 +78,7 @@
    "a": "Milwaukee Bucks",
    "h": "Atlanta Hawks",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910228",
@@ -84,7 +86,7 @@
    "a": "LA Clippers",
    "h": "Cleveland Cavaliers",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910229",
@@ -92,7 +94,7 @@
    "a": "Orlando Magic",
    "h": "Indiana Pacers",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910230",
@@ -484,6 +486,102 @@
    "a": "New York Knicks",
    "h": "Golden State Warriors",
    "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401910279",
+   "s": "2027-01-08T00:00:00Z",
+   "a": "Indiana Pacers",
+   "h": "Atlanta Hawks",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910280",
+   "s": "2027-01-08T00:00:00Z",
+   "a": "Denver Nuggets",
+   "h": "Charlotte Hornets",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910281",
+   "s": "2027-01-08T00:00:00Z",
+   "a": "Cleveland Cavaliers",
+   "h": "Orlando Magic",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910282",
+   "s": "2027-01-08T00:00:00Z",
+   "a": "Oklahoma City Thunder",
+   "h": "Washington Wizards",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910283",
+   "s": "2027-01-08T00:30:00Z",
+   "a": "Miami Heat",
+   "h": "Brooklyn Nets",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910284",
+   "s": "2027-01-08T00:30:00Z",
+   "a": "Minnesota Timberwolves",
+   "h": "Toronto Raptors",
+   "t": "prime",
+   "state": "pre"
+  },
+  {
+   "id": "401910285",
+   "s": "2027-01-08T01:00:00Z",
+   "a": "Portland Trail Blazers",
+   "h": "Dallas Mavericks",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910286",
+   "s": "2027-01-08T01:00:00Z",
+   "a": "LA Clippers",
+   "h": "Milwaukee Bucks",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910287",
+   "s": "2027-01-08T01:30:00Z",
+   "a": "Memphis Grizzlies",
+   "h": "Houston Rockets",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910288",
+   "s": "2027-01-08T03:00:00Z",
+   "a": "Detroit Pistons",
+   "h": "Golden State Warriors",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910289",
+   "s": "2027-01-08T03:00:00Z",
+   "a": "Boston Celtics",
+   "h": "Los Angeles Lakers",
+   "t": "prime",
+   "state": "pre"
+  },
+  {
+   "id": "401910290",
+   "s": "2027-01-08T03:00:00Z",
+   "a": "Chicago Bulls",
+   "h": "Sacramento Kings",
+   "t": "lp",
    "state": "pre"
   }
  ]
