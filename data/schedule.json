@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:14:17.145Z",
+ "generated": "2027-01-01T21:10:39.009Z",
  "partial": {},
  "games": [
   {
@@ -536,6 +536,70 @@
    "id": "401910290",
    "s": "2027-01-08T03:00:00Z",
    "a": "Chicago Bulls",
+   "h": "Sacramento Kings",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910291",
+   "s": "2027-01-09T00:00:00Z",
+   "a": "Miami Heat",
+   "h": "Philadelphia 76ers",
+   "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401910292",
+   "s": "2027-01-09T00:00:00Z",
+   "a": "Minnesota Timberwolves",
+   "h": "Washington Wizards",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910293",
+   "s": "2027-01-09T00:30:00Z",
+   "a": "Utah Jazz",
+   "h": "Toronto Raptors",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910294",
+   "s": "2027-01-09T01:00:00Z",
+   "a": "Orlando Magic",
+   "h": "New Orleans Pelicans",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910295",
+   "s": "2027-01-09T01:00:00Z",
+   "a": "Memphis Grizzlies",
+   "h": "San Antonio Spurs",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910296",
+   "s": "2027-01-09T02:30:00Z",
+   "a": "Phoenix Suns",
+   "h": "Dallas Mavericks",
+   "t": "espn",
+   "state": "pre"
+  },
+  {
+   "id": "401910297",
+   "s": "2027-01-09T03:00:00Z",
+   "a": "Detroit Pistons",
+   "h": "Los Angeles Lakers",
+   "t": "lp",
+   "state": "pre"
+  },
+  {
+   "id": "401910298",
+   "s": "2027-01-09T03:00:00Z",
+   "a": "New York Knicks",
    "h": "Sacramento Kings",
    "t": "lp",
    "state": "pre"
