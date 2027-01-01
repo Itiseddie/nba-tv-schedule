@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:47:36.977Z",
+ "generated": "2027-01-01T00:03:08.398Z",
  "partial": {},
  "games": [
   {
@@ -78,7 +78,9 @@
    "a": "Milwaukee Bucks",
    "h": "Atlanta Hawks",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 111,
+   "hs": 128
   },
   {
    "id": "401910228",
@@ -86,7 +88,9 @@
    "a": "LA Clippers",
    "h": "Cleveland Cavaliers",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 123,
+   "hs": 135
   },
   {
    "id": "401910229",
@@ -94,7 +98,9 @@
    "a": "Orlando Magic",
    "h": "Indiana Pacers",
    "t": "lp",
-   "state": "in"
+   "state": "post",
+   "as": 135,
+   "hs": 110
   },
   {
    "id": "401910230",
@@ -102,7 +108,9 @@
    "a": "Denver Nuggets",
    "h": "Minnesota Timberwolves",
    "t": "prime",
-   "state": "pre"
+   "state": "post",
+   "as": 123,
+   "hs": 114
   },
   {
    "id": "401910231",
@@ -110,7 +118,7 @@
    "a": "Brooklyn Nets",
    "h": "Sacramento Kings",
    "t": "lp",
-   "state": "pre"
+   "state": "in"
   },
   {
    "id": "401910232",
