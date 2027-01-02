@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:10:39.009Z",
+ "generated": "2027-01-02T00:29:53.282Z",
  "partial": {},
  "games": [
   {
@@ -98,7 +98,9 @@
    "a": "San Antonio Spurs",
    "h": "Washington Wizards",
    "t": "nbatv",
-   "state": "pre"
+   "state": "post",
+   "as": 120,
+   "hs": 101
   },
   {
    "id": "401910236",
